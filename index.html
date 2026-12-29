@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sai Teja A, Data Engineer</title>
+<meta name="description" content="Data Engineer working with Microsoft Fabric, Databricks and PySpark. I build data platforms people can trust.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#18222e;--mute:#51606f;--paper:#f5f7f8;--card:#fff;--line:#d5dce1;--bronze:#96522d;--silver:#b4c0c9;--gold:#efb92e;--plum:#5b2a4e;--bad:#b3261e;--ok:#1d6b45}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 Archivo,'Segoe UI',Arial,sans-serif}
+.w{max-width:1080px;margin:0 auto;padding:0 24px}
+a{color:var(--plum);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,h3,p{margin:0}
+h1,h2{font-stretch:118%;font-weight:750;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(38px,6.4vw,72px)}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:23px;line-height:1.25;font-weight:700}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;flex-wrap:wrap}
+nav b{font-size:18px}
+nav div{display:flex;gap:22px}
+nav a{color:var(--ink);text-decoration:none}nav a:hover{text-decoration:underline}
+.hero{padding:44px 0 40px}
+.hero p{font-size:20px;max-width:62ch;color:var(--mute);margin:22px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.b{display:inline-block;font:600 16px/1.2 Archivo,'Segoe UI',Arial,sans-serif;padding:13px 20px;border-radius:6px;border:1.5px solid var(--plum);background:var(--plum);color:#fff;text-decoration:none;cursor:pointer}
+.b.alt{background:transparent;color:var(--plum)}
+.b:hover{filter:brightness(1.12)}.b.alt:hover{background:#efe6ec;filter:none}
+/* night run */
+.run{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px}
+.top{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;flex-wrap:wrap;margin-bottom:20px}
+.top p{color:var(--mute);max-width:52ch;margin-top:4px}
+.g{display:grid;grid-template-columns:minmax(96px,1.3fr) repeat(3,1fr);gap:7px;font-size:15px}
+.g>*{min-width:0}
+.hd{font-weight:650;padding-bottom:2px}
+.src{display:flex;align-items:center;line-height:1.25}
+.c{height:36px;border-radius:5px;background:#e9edf0;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;line-height:1.1;text-align:center}
+.c i{position:absolute;inset:0;transform:scaleX(0);transform-origin:left;transition:transform .38s ease-out}
+.c span{position:relative;opacity:0;transition:opacity .2s .15s}
+.c.on i{transform:none}.c.on span{opacity:1}
+.br i{background:var(--bronze)}.br span{color:#fff}.si i{background:var(--silver)}.go i{background:var(--gold)}
+.c.err i{background:var(--bad)}.c.err span{color:#fff}
+.c.old i{background:repeating-linear-gradient(135deg,#e9edf0 0 7px,#d3dbe1 7px 14px)}.c.old span{color:var(--ink)}
+.end{margin-top:18px;padding:14px 16px;border-radius:6px;background:#eef1f3;min-height:56px;font-weight:550}
+.end.good{background:#e2f0e8;color:#124a2f}.end.warn{background:#fdf1cf;color:#5a4100}
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:52px 0 0;margin:0}
+.nums dt{font-size:clamp(30px,4vw,46px);font-weight:750;font-stretch:112%;line-height:1.1;letter-spacing:-.02em}
+.nums dd{margin:6px 0 0;color:var(--mute);line-height:1.4}
+.nums>div{display:flex;flex-direction:column}
+section{padding:84px 0 0}
+.lead{color:var(--mute);margin:12px 0 0;max-width:62ch}
+.p{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding:42px 0;border-bottom:1px solid var(--line)}
+.p:last-child{border:0}
+.p dl{margin:16px 0 0}.p dt{font-weight:700;margin-top:12px}.p dd{margin:0;color:#33414f}
+.tools{margin-top:16px;font-size:15px;color:var(--mute)}
+.fig{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;margin:0}
+.fig figcaption{font-size:14px;color:var(--mute);margin-top:14px;line-height:1.45}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:9px 8px 9px 0;border-bottom:1px solid var(--line)}
+tr.new td{background:#fdf1cf;font-weight:650}tr.new td:first-child{padding-left:8px}
+.m{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
+.m b{aspect-ratio:1;border-radius:4px;background:#e4e9ec}.m .d{background:var(--silver)}.m .a{background:var(--gold)}
+.key{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;margin-top:14px}
+.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:-1px;background:var(--k)}
+svg{display:block;width:100%;height:auto}svg text{font-family:Archivo,'Segoe UI',Arial,sans-serif;fill:var(--ink)}
+.more{display:grid;grid-template-columns:1fr 1fr;gap:26px 44px;margin-top:30px}
+.more p{color:#33414f;margin-top:4px}.more h3{font-size:19px}
+.job{display:grid;grid-template-columns:210px 1fr;gap:28px;padding:26px 0;border-bottom:1px solid var(--line)}
+.job:last-child{border:0}.job>span{color:var(--mute)}.job ul{margin:10px 0 0;padding-left:19px}.job li{margin:5px 0;color:#33414f}
+.sk{display:grid;grid-template-columns:210px 1fr;gap:12px 28px;margin:28px 0 0}.sk dt{font-weight:700}.sk dd{margin:0;color:#33414f}
+.ct{background:var(--plum);color:#fff;margin-top:92px;padding:62px 0}
+.ct p{margin:12px 0 24px;color:#eadfe7;max-width:56ch}.ct .b{background:#fff;color:var(--plum);border-color:#fff}.ct .b.alt{background:transparent;color:#fff}.ct .b.alt:hover{background:#ffffff1f}
+@media(max-width:760px){.w{padding:0 18px}.hero{padding-top:22px}.hero p{font-size:18px}nav div{gap:16px;font-size:16px}.nums{grid-template-columns:1fr 1fr}.p,.more{grid-template-columns:1fr;gap:26px}.job,.sk{grid-template-columns:1fr;gap:6px}.sk dd{margin-bottom:12px}.run{padding:18px 14px}.c{font-size:12.5px}.g{gap:5px;font-size:14px}section{padding-top:64px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="w">
+<nav aria-label="Main"><b>Sai Teja A</b><div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+<h1>I build data platforms people can trust.</h1>
+<p>I'm Sai Teja, a Data Engineer in Bengaluru. I work with Microsoft Fabric, Databricks and PySpark. Today I run a nightly platform that brings SAP, sales, vending and vehicle data together for Power BI.</p>
+<div class="btns"><a class="b" href="#work">See my work</a><a class="b alt" href="mailto:saitejaa024@gmail.com">Email me</a></div>
+</header>
+
+<div class="run" id="run">
+<div class="top"><div><h3>What happens every night at 03:00</h3><p>A small demo of how my pipeline works. Try breaking it.</p></div>
+<div class="btns"><button class="b" id="ok" type="button">Run the night load</button><button class="b alt" id="bad" type="button">Make SAP login fail</button></div></div>
+<div class="g" id="grid"><div class="hd">Source</div><div class="hd">Bronze</div><div class="hd">Silver</div><div class="hd">Gold</div></div>
+<div class="end" id="end" role="status">Waiting for 03:00.</div>
+</div>
+
+<dl class="nums">
+<div><dt>248M</dt><dd>SAP rows loaded and matched with the source</dd></div>
+<div><dt>~270</dt><dd>tables loaded by one framework</dd></div>
+<div><dt>6</dt><dd>source systems in one platform</dd></div>
+<div><dt>500GB+</dt><dd>of banking data processed a day at Hexaware</dd></div>
+</dl>
+
+<section id="work"><h2>Three problems I solved</h2>
+<p class="lead">These come from real projects. The diagrams use made-up data, because the real data belongs to the client.</p>
+
+<article class="p"><div><h3>Adding a table without writing a pipeline</h3><dl>
+<dt>Problem</dt><dd>Six systems and about 270 tables. One pipeline per table would be impossible to look after.</dd>
+<dt>What I did</dt><dd>I put every table in a control table: where it comes from, its key and how it loads. One pipeline reads the rows and does the work.</dd>
+<dt>Result</dt><dd>A new table is a new row. Every table gets the same checks and the same audit record.</dd></dl>
+<p class="tools">Fabric pipelines, PySpark, Delta Lake, T-SQL</p></div>
+<figure class="fig"><table><thead><tr><th>Table</th><th>Load</th><th>Key</th><th>Active</th></tr></thead><tbody><tr><td>orders</td><td>Incremental</td><td>order_id</td><td>Yes</td></tr><tr><td>customers</td><td>Incremental</td><td>customer_id</td><td>Yes</td></tr><tr><td>price_list</td><td>Full</td><td>item_id</td><td>Yes</td></tr><tr class="new"><td>deliveries</td><td>Incremental</td><td>delivery_id</td><td>Yes</td></tr></tbody></table><figcaption>The highlighted row is all it takes to add a table.</figcaption></figure></article>
+
+<article class="p"><div><h3>Loading 248 million rows, two calls at a time</h3><dl>
+<dt>Problem</dt><dd>We needed the full SAP history, but the SAP team allowed only two calls to run at once.</dd>
+<dt>What I did</dt><dd>I split the history into small ranges, ran two at a time and checked the row count after each one. If a range failed, only that range ran again.</dd>
+<dt>Result</dt><dd>All 248 million rows loaded. Source, Bronze and Silver counts matched, with no duplicates.</dd></dl>
+<p class="tools">SAP S/4HANA OData, PySpark, Delta Lake</p></div>
+<figure class="fig"><div class="m" id="m" role="img" aria-label="Grid of ranges: most are checked, two are loading, the rest are waiting"></div><div class="key"><span style="--k:var(--silver)">Loaded and checked</span><span style="--k:var(--gold)">Loading now</span><span style="--k:#e4e9ec">Waiting</span></div><figcaption>Each square is one range of history. Never more than two are loading.</figcaption></figure></article>
+
+<article class="p"><div><h3>Finding the invoices that went missing</h3><dl>
+<dt>Problem</dt><dd>The business sent a list of missing invoices, but every load had finished without an error.</dd>
+<dt>What I did</dt><dd>I found that some invoices reached the sales system late. The load had already moved past their date, so it never saw them. I made each run look back 30 days and loaded the missed ones.</dd>
+<dt>Result</dt><dd>Late invoices are now picked up. A weekly check compares the source with the platform.</dd></dl>
+<p class="tools">SQL, watermarks, Delta MERGE, reconciliation</p></div>
+<figure class="fig"><svg viewBox="0 0 440 210" role="img" aria-label="Timeline: a late invoice falls before the last load date but inside the 30-day look-back window">
+<rect x="150" y="52" width="200" height="84" rx="6" fill="#fdf1cf"/><text x="250" y="76" text-anchor="middle" font-size="15" font-weight="650">30-day look-back</text>
+<line x1="16" y1="136" x2="424" y2="136" stroke="#8595a3" stroke-width="2"/>
+<line x1="350" y1="34" x2="350" y2="146" stroke="#5b2a4e" stroke-width="3"/><text x="350" y="24" text-anchor="middle" font-size="15" font-weight="650">Last load</text>
+<g fill="#8595a3"><circle cx="50" cy="136" r="6"/><circle cx="92" cy="136" r="6"/><circle cx="130" cy="136" r="6"/><circle cx="184" cy="136" r="6"/><circle cx="296" cy="136" r="6"/></g>
+<circle cx="238" cy="136" r="10" fill="#b3261e"/><text x="238" y="172" text-anchor="middle" font-size="15" font-weight="650">Late invoice</text><text x="238" y="192" text-anchor="middle" font-size="14">dated here, arrived after the load</text></svg><figcaption>Without the look-back, the next run reads only what comes after the last load.</figcaption></figure></article>
+</section>
+
+<section><h2>Also built</h2><div class="more">
+<div><h3>Data profiling</h3><p>Checks fill rate, uniqueness and keys across 100+ tables and about 3,000 columns in around 12 minutes.</p></div>
+<div><h3>Nightly reconciliation</h3><p>Compares the layers across about 250 controls and emails the status.</p></div>
+<div><h3>Row-level security data</h3><p>Links each user to the data they are allowed to see, refreshed every day.</p></div>
+<div><h3>SAS to Databricks</h3><p>Moved 20+ old SAS scripts to PySpark and made processing about 40% more efficient.</p></div></div></section>
+
+<section id="experience"><h2>Experience</h2><div style="margin-top:14px">
+<div class="job"><span>May 2026 to present<br>Bengaluru</span><div><h3>Data Engineer, Data Semantics</h3><ul><li>End-to-end ownership of a Microsoft Fabric platform for a food and beverage business.</li><li>Bronze, Silver and Gold layers, with 96 Gold tables for Power BI.</li><li>Traced capacity slowdowns to report queries, not the pipelines.</li></ul></div></div>
+<div class="job"><span>Apr 2022 to Apr 2026<br>Chennai</span><div><h3>Data Engineer, Hexaware Technologies</h3><ul><li>Banking data on Azure Databricks: 500GB+ a day in under two hours.</li><li>Built 50+ Azure Data Factory pipelines.</li><li>Added incremental loads and SCD Type 2 history, cutting ETL run time by about 45%.</li><li>Mentored junior engineers as a Learning Ambassador.</li></ul></div></div>
+<div class="job"><span>Jun 2021 to Jan 2022</span><div><h3>SQL Developer, Galaxy Tech Solutions</h3><ul><li>T-SQL queries, stored procedures and reports on SQL Server.</li></ul></div></div></div></section>
+
+<section id="skills"><h2>Skills</h2><dl class="sk">
+<dt>Platforms</dt><dd>Microsoft Fabric, Azure Databricks, Azure Data Factory, ADLS Gen2, Azure Synapse</dd>
+<dt>Languages</dt><dd>PySpark, Spark SQL, T-SQL, Python</dd>
+<dt>Data design</dt><dd>Delta Lake, medallion architecture, star schema, SCD Type 2, incremental loads</dd>
+<dt>Sources</dt><dd>SAP S/4HANA OData, REST APIs, SQL Server, MySQL, Oracle, Excel and SharePoint</dd>
+<dt>Certification</dt><dd>Databricks Certified Data Engineer Associate. Preparing for Microsoft DP-700.</dd></dl></section>
+</div>
+
+<footer class="ct" id="contact"><div class="w"><h2>Let's talk about data</h2><p>If your reports don't match or your loads keep failing, I'd like to hear about it.</p>
+<div class="btns"><a class="b" href="mailto:saitejaa024@gmail.com">saitejaa024@gmail.com</a><a class="b alt" href="https://www.linkedin.com/in/sai-teja-a-86a844397">LinkedIn</a></div></div></footer>
+
+<script>
+const names=['SAP','Sales app','Vending','Vehicles','Excel','Market data'],g=document.getElementById('grid'),end=document.getElementById('end'),rows=[];
+names.forEach(n=>{const s=document.createElement('div');s.className='src';s.textContent=n;g.append(s);
+ rows.push(['br','si','go'].map(k=>{const c=document.createElement('div');c.className='c '+k;c.innerHTML='<i></i><span></span>';g.append(c);return c}))});
+const words=['Raw','Clean','Ready'],kinds=['br','si','go'],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let timers=[];
+function run(fail){
+ timers.forEach(clearTimeout);timers=[];
+ const at=(ms,f)=>still?f():timers.push(setTimeout(f,ms));
+ rows.flat().forEach((c,i)=>{c.className='c '+kinds[i%3];c.lastChild.textContent=''});
+ end.className='end';end.textContent='03:00. Reading the control table and starting the loads.';
+ rows.forEach((r,i)=>r.forEach((c,j)=>at(500+j*800+i*110,()=>{
+  let t=words[j];
+  if(fail&&i===0){t=j?'Yesterday':'Login error';c.classList.add(j?'old':'err')}
+  c.lastChild.textContent=t;c.classList.add('on')})));
+ at(3300,()=>end.textContent='Checking the Gold tables before Power BI refreshes.');
+ at(4500,()=>{end.className='end '+(fail?'warn':'good');
+  end.textContent=fail?'Five sources are fresh. SAP stays on yesterday\u2019s data, and the email says so clearly. One failed source doesn\u2019t stop the others.':'Checks passed. Power BI is refreshed and the summary email is sent.'});
+}
+document.getElementById('ok').onclick=()=>run(false);
+document.getElementById('bad').onclick=()=>run(true);
+run(false);
+const m=document.getElementById('m');for(let i=0;i<32;i++){const b=document.createElement('b');b.className=i<19?'d':i<21?'a':'';m.append(b)}
+</script>
+</body></html>
